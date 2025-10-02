@@ -1,7 +1,7 @@
-function AddTodo({val,change,add}) {
+function AddTodo({todoNameElement,add}) {
   return (
     <div className="inputDiv">
-      <input type="text" value={val} onChange={change} />
+      <input type="text" ref={todoNameElement}/>
       <button onClick={add} className="btn">
         Add
       </button>
